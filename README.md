@@ -130,4 +130,11 @@ src/
 - Add **Swagger documentation** for easier API testing.
 - Implement **authentication** for managing routes and drivers securely.
 
+## API Documentation
+
+You can explore and test the API endpoints using the Postman documentation below:
+
+[![Postman Docs](https://img.shields.io/badge/Postman-Documentation-orange?logo=postman)](https://documenter.getpostman.com/view/47449582/2sB3QCRtHS)
+
+
 ---
