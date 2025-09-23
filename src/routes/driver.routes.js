@@ -6,6 +6,6 @@ const { driverSchema } = require("../validations/driverValidation");
 const validate = require("../middlewares/validate");
 
 router.post("/", validate(driverSchema), driverController.AddDriver);
-router.get("/:driverId/history", driverController.getDriverHistory);
+router.get("/:id/history", driverController.getDriverHistory);
 
 module.exports = router;
